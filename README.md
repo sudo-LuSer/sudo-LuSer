@@ -10,3 +10,8 @@
 <div>
 <!--<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudo-LuSer&layout=compact&theme=onedark&langs_count=15" />-->
 </div>
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=sudo-LuSer&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=sudo-LuSer&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark)
+
+
+![](https://komarev.com/ghpvc/?username=sudo-LuSer&color=3acc52)
